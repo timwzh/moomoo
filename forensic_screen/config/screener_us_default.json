@@ -1,0 +1,17 @@
+{
+  "filters": [
+    {"type": "simple_field", "field": "MARKET", "values": ["US"]},
+    {"type": "simple_property", "name": "MARKET_CAP", "lower": 1000000000.0},
+    {"type": "simple_property", "name": "PRICE", "lower": 5.0}
+  ],
+  "retrieves": [
+    {"type": "basic", "name": "CODE"},
+    {"type": "basic", "name": "NAME"},
+    {"type": "simple", "name": "MARKET_CAP"}
+  ],
+  "sort": {
+    "direction": "DESC",
+    "property_type": "simple",
+    "property_params": {"name": "MARKET_CAP"}
+  }
+}

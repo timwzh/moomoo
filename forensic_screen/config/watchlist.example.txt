@@ -1,0 +1,5 @@
+# One ticker per line (US equities)
+AAPL
+MSFT
+NVDA
+GOOGL
