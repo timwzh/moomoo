@@ -1,0 +1,21 @@
+profitability:
+  margin_drop_pp: 3.0
+  consecutive_quarters: 2
+
+efficiency:
+  dio_or_ar_days_increase_pct: 15.0
+  consecutive_quarters: 2
+
+roic:
+  historical_peak_min: 15.0
+  decline_from_peak_pp: 5.0
+  lookback_quarters: 4
+
+cash_flow:
+  ocf_ni_divergence_ratio: -0.25
+
+earnings_quality:
+  non_operating_pretax_share: 0.20
+
+debt:
+  debt_to_assets_max: 0.40

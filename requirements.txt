@@ -1,0 +1,9 @@
+moomoo-api>=10.4.6408
+pandas>=2.0
+edgartools>=5.23
+anthropic>=0.40
+pydantic>=2.0
+pyyaml>=6.0
+python-dotenv>=1.0
+backtrader
+matplotlib
